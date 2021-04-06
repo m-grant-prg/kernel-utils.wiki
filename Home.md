@@ -6,4 +6,4 @@ This AutoTools project contains helper scripts for kernel hacking and building.
 Blog
 ----
 Occasionally useful blogs about my projects and development and packaging environments can be found at:
-https://swbitsnpieces.blogspot.com
+[https://techmiscellany.tech.blog/](https://techmiscellany.tech.blog/)
